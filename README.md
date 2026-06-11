@@ -3,6 +3,7 @@ Vigil is a high-performance, low-distraction e-paper display with zero cloud dep
 
 <img width="1672" height="941" alt="Image" src="https://github.com/user-attachments/assets/1b11fc80-3af1-4f67-9e1e-ee3f6e9dd5ba" />
 
+<a id="coming-soon"></a>
 # VigilOS — Coming soon, starting with the emulator.
 VigilOS is the brain behind your Vigil display, and we are soon going to be releasing a VM here that serves a simulation of the experience of running VigilOS on an actual Vigil Stele. VigilOS connects to your tools, pulls live data, and renders everything cleanly on e-ink — all locally, with no cloud dependencies and no remote servers that can go down. We are preparing to release our first public version: VigilOS Schönfinkel (beta), very soon, so check back!
 
