@@ -17,3 +17,5 @@ VigilOS is a minimalist embedded Linux operating system whose operation centers 
 * **Extensions Manager**; a service responsible for setting up and tearing down extensions, automations, and Docker images to reflect the user preferences in Store.
 
 ⭐ Star to follow along or check us out at [VigilHQ.io](https://vigilhq.io).
+
+<img width="590" height="739" alt="Image" src="https://github.com/user-attachments/assets/427652b4-4150-4a6e-bc96-876e64585d0e" />
