@@ -9,12 +9,19 @@ VigilOS is the brain behind your Vigil display, and we are soon going to be rele
 
 # How it works
 VigilOS is a minimalist embedded Linux operating system whose operation centers around the following Docker containers, managed by Docker Compose:
+<a id="phdps"></a>
 * **phdps**; short for Pheidippides. It runs lambda functions (as in local and ephemeral, not AWS) and it is named after the 5th-century-BC Athenian running courier who was the central figure in the story that inspired the marathon race. Get it? Because he ran and it runs lambda functions? Ah? Anyway. These lambda functions can be invoked from Activepieces workflows or by user-added Docker images that have been given permission (granted per lambda). phdps can also be configured to provide tools to AI agents whether local on Ollama or remote (e.g., controlling your Vigil from an AI-powered Telegram bot).
+<a id="activepieces"></a>
 * **Activepieces**; the central hub for receiving data into the system for rendering and running workflows. Essentially the backbone of VigilOS. It can run event-driven automations, the most important of which is packaging data and sending it to the next extension, which is...
+<a id="inkpost"></a>
 * **Inkpost**; renders incoming data through Liquid HTML templates into crisp e-ink-ready frames using our fully self-contained CSS framework. It also serves a dual purpose as the web UI for settings etc., because duplicating rendering tools on embedded Linux is dumb. Settings and plugin configurations are written to Store.
+<a id="ollama"></a>
 * **Ollama**; we included Ollama to enforce a standard contract for using local AI, but a raw RK3566 is not powerful enough to run that many useful AI workflows. An M.2 AI accelerator (PCIe Gen2 x1) will need to be plugged into the M.2 slot to use it effectively, but Ollama *can* do some basic things without the accelerator, just with smaller, quantised models.
+<a id="store"></a>
 * **Store**; a lightweight service over a single SQLite file — one volume, no database server, trivial backups. For settings, configuration, and other such cruft.
+<a id="hardware"></a>
 * **Hardware**; a service that interfaces with the hardware, passing button presses to Activepieces or phdps, and passing images to the physical screen. An alternate version exists for the VM, where there is a web interface with clickable buttons and a simulated e-ink screen.
+<a id="manager"></a>
 * **Extensions Manager**; a service responsible for setting up and tearing down extensions, automations, and Docker images to reflect the user preferences in Store.
 
 ⭐ Star to follow along or check us out at [VigilHQ.io](https://vigilhq.io).
